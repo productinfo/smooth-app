@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the asyncLoad method from the LocationListPhotonSupplier class, for the Dart programming language.">
+  <title>asyncLoad method - LocationListPhotonSupplier class - location_list_photon_supplier library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v2">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+  
+</head>
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+<script>try{if(localStorage.getItem('colorTheme')==='true')document.body.classList.replace('light-theme','dark-theme');}catch(_){}</script>
+<div id="overlay-under-drawer"></div>
+<header id="title">
+  
+  <span id="sidenav-left-toggle" role="button" tabindex="0" aria-label="Toggle navigation"><svg class="dartdoc-icon" viewBox="0 -960 960 960" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">smooth_app</a></li>
+    <li><a href="../../data_models_location_list_photon_supplier/">data_models&#47;location_list_photon_supplier.dart</a></li>
+    <li><a href="../../data_models_location_list_photon_supplier/LocationListPhotonSupplier-class.html">LocationListPhotonSupplier</a></li>
+    <li class="self-crumb">asyncLoad method</li>
+  </ol>
+  <div class="self-name">asyncLoad</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <button class="toggle" id="theme-button" title="Toggle between light and dark mode" aria-label="Light and dark mode toggle">
+    <svg class="dartdoc-icon" id="dark-theme-button" viewBox="0 -960 960 960" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Zm0-80q88 0 158-48.5T740-375q-20 5-40 8t-40 3q-123 0-209.5-86.5T364-660q0-20 3-40t8-40q-78 32-126.5 102T200-480q0 116 82 198t198 82Zm-10-270Z"/></svg>
+    <svg class="dartdoc-icon" id="light-theme-button" viewBox="0 -960 960 960" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M480-360q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm0 80q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Zm326-268Z"/></svg>
+  </button>
+</header>
+<main>
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="data_models_location_list_photon_supplier&#47;LocationListPhotonSupplier-class-sidebar.html"
+    data-below-sidebar="">
+    <div>
+<h1><span class="kind-method">asyncLoad</span> method 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+  <div>
+    <ol class="annotation-list">
+        <li>@<a href="https://api.flutter.dev/flutter/dart-core/override-constant.html">override</a></li>
+    </ol>
+  </div>
+<span class="returntype"><a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a>?</span>&gt;</span></span>
+<span class="name ">asyncLoad</span>(<wbr>)
+
+      <div class="features"><span class="feature">override</span></div>
+
+    </section>
+    
+<section class="desc markdown">
+  <p>Returns null if OK, or the message error</p>
+</section>
+<p class="inherited-documentation">
+  Documentation inherited from <span><a href="../../data_models_location_list_supplier/LocationListSupplier/asyncLoad.html">LocationListSupplier.asyncLoad</a></span>.
+</p>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">@override
+Future&lt;String?&gt; asyncLoad() async {
+  &#47;&#47; don&#39;t ask me why, but it looks like we need to explicitly set a language,
+  &#47;&#47; or else we get different (and not relevant) results
+  &#47;&#47; and only en,fr,de can be used.
+  OpenFoodFactsLanguage getQueryLanguage() =&gt;
+      switch (ProductQuery.getLanguage()) {
+        OpenFoodFactsLanguage.FRENCH =&gt; OpenFoodFactsLanguage.FRENCH,
+        OpenFoodFactsLanguage.GERMAN =&gt; OpenFoodFactsLanguage.GERMAN,
+        OpenFoodFactsLanguage.ENGLISH =&gt; OpenFoodFactsLanguage.ENGLISH,
+        _ =&gt; OpenFoodFactsLanguage.ENGLISH,
+      };
+
+  try {
+    locations.clear();
+    final http.Response response = await http.get(
+      Uri(
+        scheme: &#39;https&#39;,
+        host: &#39;photon.komoot.io&#39;,
+        path: &#39;api&#39;,
+        query:
+            &#39;q=${Uri.encodeComponent(query)}&#39;
+            &#39;&amp;lang=${getQueryLanguage().offTag}&#39;
+            &#39;&amp;limit=100&#39;
+            &#39;${_getAdditionalParameters()}&#39;,
+      ),
+      headers: &lt;String, String&gt;{&#39;User-Agent&#39;: &#39;OpenFoodFacts&#47;MobileApp&#39;},
+    );
+    if (response.statusCode != 200) {
+      return &#39;Could not retrieve locations&#39;;
+    }
+    final Map&lt;String, dynamic&gt; map = jsonDecode(
+      utf8.decode(response.bodyBytes),
+    );
+    if (map[&#39;type&#39;] != &#39;FeatureCollection&#39;) {
+      return &#39;Unexpected result type: ${map[&#39;type&#39;]}&#39;;
+    }
+    final List&lt;dynamic&gt; features = map[&#39;features&#39;];
+    for (final Map&lt;String, dynamic&gt; item in features) {
+      final Map&lt;String, dynamic&gt; properties = item[&#39;properties&#39;];
+      final String? short = properties[&#39;osm_type&#39;];
+      if (short == null) {
+        continue;
+      }
+      LocationOSMType? osmType;
+      for (final LocationOSMType item in LocationOSMType.values) {
+        if (short == item.short) {
+          osmType = item;
+          break;
+        }
+      }
+      if (osmType == null) {
+        continue;
+      }
+      final Map&lt;String, dynamic&gt; geometry = item[&#39;geometry&#39;];
+      final String type = geometry[&#39;type&#39;];
+      if (type != &#39;Point&#39;) {
+        continue;
+      }
+      final List&lt;dynamic&gt; coordinates = geometry[&#39;coordinates&#39;];
+      final double longitude = coordinates[0] as double;
+      final double latitude = coordinates[1] as double;
+      final int osmId = properties[&#39;osm_id&#39;];
+      final String? name = properties[&#39;name&#39;];
+      final String? street = properties[&#39;street&#39;];
+      final String? city = properties[&#39;city&#39;];
+      final String? countryCode = properties[&#39;countrycode&#39;];
+      final String? country = properties[&#39;country&#39;];
+      final String? postCode = properties[&#39;postcode&#39;];
+      final String? osmKey = properties[&#39;osm_key&#39;];
+      final String? osmValue = properties[&#39;osm_value&#39;];
+      final OsmLocation osmLocation = OsmLocation(
+        osmId: osmId,
+        osmType: osmType,
+        longitude: longitude,
+        latitude: latitude,
+        name: name,
+        city: city,
+        postcode: postCode,
+        street: street,
+        country: country,
+        countryCode: countryCode,
+        osmKey: osmKey,
+        osmValue: osmValue,
+      );
+      locations.add(osmLocation);
+    }
+  } catch (e) {
+    locations.clear();
+    return e.toString();
+  }
+  return null;
+}</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">smooth_app</a></li>
+    <li><a href="../../data_models_location_list_photon_supplier/">location_list_photon_supplier</a></li>
+    <li><a href="../../data_models_location_list_photon_supplier/LocationListPhotonSupplier-class.html">LocationListPhotonSupplier</a></li>
+    <li class="self-crumb">asyncLoad method</li>
+</ol>
+
+    <h5>LocationListPhotonSupplier class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-->
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+</div><!--/.sidebar-offcanvas-->
+</main>
+<footer>
+  <span class="no-break">
+    smooth_app
+      0.0.0+734
+  </span>
+  
+</footer>
+
+
+<script src="../../static-assets/highlight.pack.js?v1" defer></script>
+<script src="../../static-assets/docs.dart.js" defer></script>
+
+</body>
+</html>
+
